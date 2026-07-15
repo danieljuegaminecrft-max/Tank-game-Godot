@@ -1,0 +1,28 @@
+# Godot specific ignores
+.godot/
+*.import
+*.generated.gd
+*.exe
+*.pck
+*.so
+*.dylib
+*.dll
+
+# Project exports
+export/
+export_presets.cfg
+
+# User settings
+user://
+*.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db

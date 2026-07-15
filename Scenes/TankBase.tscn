@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://dyw06pwmg64ml"]
+
+[ext_resource type="Script" path="res://Scripts/tank.gd"]
+
+[node name="Tank" type="CharacterBody3D"]
+script = ExtResource("res://Scripts/tank.gd")
