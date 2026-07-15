@@ -1,0 +1,11 @@
+[gd_scene load_steps=1 format=3 uid="uid://c13pq25pnde5b"]
+
+[node name="HealthBar3D" type="Node3D"]
+
+[node name="Sprite3D" type="Sprite3D" parent="."]
+position = Vector3(0, 3, 0)
+billboard = BaseMaterial3D.BILLBOARD_ENABLED
+
+[node name="HealthLabel" type="Label3D" parent="."]
+position = Vector3(0, 3.5, 0)
+text = "100/100"

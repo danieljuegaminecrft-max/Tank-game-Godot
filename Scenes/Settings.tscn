@@ -1,0 +1,72 @@
+[gd_scene load_steps=1 format=3 uid="uid://dnnx7p92gpmj"]
+
+[node name="Settings" type="Control"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="Panel" type="PanelContainer" parent="."]
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="MarginContainer" type="MarginContainer" parent="Panel"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Panel/MarginContainer"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="Title" type="Label" parent="Panel/MarginContainer/VBoxContainer"]
+text = "CONFIGURACIÓN"
+add_theme_font_size_override = 48
+text_overrun_behavior = TextServer.OVERRUN_NO_TRIMMING
+alignment = TextServer.HORIZONTAL_CENTER
+
+[node name="Spacer1" type="Control" parent="Panel/MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 30)
+
+[node name="AudioSection" type="Label" parent="Panel/MarginContainer/VBoxContainer"]
+text = "AUDIO"
+
+[node name="MusicLabel" type="Label" parent="Panel/MarginContainer/VBoxContainer"]
+text = "Música:"
+
+[node name="MusicCheckBox" type="CheckBox" parent="Panel/MarginContainer/VBoxContainer"]
+button_pressed = true
+
+[node name="SFXLabel" type="Label" parent="Panel/MarginContainer/VBoxContainer"]
+text = "Efectos de Sonido:"
+
+[node name="SFXCheckBox" type="CheckBox" parent="Panel/MarginContainer/VBoxContainer"]
+button_pressed = true
+
+[node name="Spacer2" type="Control" parent="Panel/MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 30)
+
+[node name="GraphicsSection" type="Label" parent="Panel/MarginContainer/VBoxContainer"]
+text = "GRÓFICOS"
+
+[node name="ThemeLabel" type="Label" parent="Panel/MarginContainer/VBoxContainer"]
+text = "Tema:"
+
+[node name="ThemeOptionButton" type="OptionButton" parent="Panel/MarginContainer/VBoxContainer"]
+item_count = 3
+selected = 0
+text = "Oscuro"
+
+[node name="DifficultyLabel" type="Label" parent="Panel/MarginContainer/VBoxContainer"]
+text = "Dificultad:"
+
+[node name="DifficultyOptionButton" type="OptionButton" parent="Panel/MarginContainer/VBoxContainer"]
+item_count = 3
+selected = 1
+text = "Normal"
+
+[node name="Spacer3" type="Control" parent="Panel/MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 50)
+size_flags_vertical = Control.SIZE_EXPAND_FILL
+
+[node name="BackButton" type="Button" parent="Panel/MarginContainer/VBoxContainer"]
+text = "ATRÁS"
+custom_minimum_size = Vector2(150, 50)
+size_flags_horizontal = Control.SIZE_SHRINK_CENTER

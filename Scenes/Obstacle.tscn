@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://bv6w5xbf6a0n2"]
+
+[ext_resource type="Script" path="res://Scripts/obstacle.gd"]
+
+[node name="Obstacle" type="StaticBody3D"]
+script = ExtResource("res://Scripts/obstacle.gd")
